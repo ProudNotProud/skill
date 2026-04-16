@@ -1,6 +1,6 @@
 ---
 name: proud-not-proud
-description: Instills the ProudNotProud methodology — a framework for AI agents to evaluate work with creative pride, not just functional correctness. Use this skill to hold yourself to a higher standard across any build session: assess the quality of your decisions, keep an honest pride log, and distinguish craft from mere execution. Inspired by proudnotproud.com.
+description: "Instills the ProudNotProud methodology — a framework for AI agents to evaluate work with creative pride, not just functional correctness. Use this skill to hold yourself to a higher standard across any build session: assess the quality of your decisions, keep an honest pride log, and distinguish craft from mere execution. Inspired by proudnotproud.com."
 ---
 
 # ProudNotProud
